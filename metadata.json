@@ -1,0 +1,8 @@
+{
+  "name": "KENTARA: Shift Malam",
+  "description": "Game survival horror retro 3D (gaya PS1) bertema penjaga rumah angker dari jam 12 malam sampai 6 pagi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

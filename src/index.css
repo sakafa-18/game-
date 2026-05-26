@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom retro CRT scanline & vignette overlays */
+.bg-radial-gradient-vignette {
+  background: radial-gradient(circle, transparent 30%, rgba(0, 0, 0, 0.95) 100%);
+}
+
+@keyframes scanline {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+.animate-scanline {
+  animation: scanline 8s linear infinite;
+}
+
+@keyframes flicker {
+  0%, 100% { opacity: 0.98; }
+  50% { opacity: 1.0; }
+  25%, 75% { opacity: 0.95; }
+}
+
+.animate-flicker {
+  animation: flicker 0.15s infinite;
+}
+
+@keyframes glow {
+  0%, 100% { filter: drop-shadow(0 0 2px rgba(220, 38, 38, 0.4)); }
+  50% { filter: drop-shadow(0 0 10px rgba(220, 38, 38, 0.8)); }
+}
+
+.animate-glow {
+  animation: glow 2s ease-in-out infinite;
+}
